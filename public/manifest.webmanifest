@@ -1,0 +1,11 @@
+{
+  "name": "Bolivia Runner",
+  "short_name": "Bolivia Runner",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#1b1140",
+  "theme_color": "#1b1140",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

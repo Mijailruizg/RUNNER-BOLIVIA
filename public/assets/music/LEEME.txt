@@ -1,0 +1,4 @@
+Opcional: copia aquí MP3 propios (con permiso de uso) con el nombre de la región
+(santacruz.mp3, amazonia.mp3, uyuni.mp3, lapaz.mp3, titicaca.mp3, cochabamba.mp3,
+sucre.mp3, potosi.mp3, tarija.mp3, chiquitania.mp3) para que suenen de fondo sin el
+reproductor de YouTube. Si no hay archivo, se usa el reproductor pequeño de YouTube.

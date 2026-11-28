@@ -1,0 +1,54 @@
+{
+  "poderes": {
+    "magnet": {
+      "name": "Chuspa Magnética",
+      "desc": "Atrae automáticamente todas las hojas de coca cercanas de los tres carriles.",
+      "img": "assets/items/pw_magnet.png",
+      "baseDuration": 8,
+      "color": "#c0392b",
+      "css": "#c0392b"
+    },
+    "shield": {
+      "name": "Casco Minero",
+      "desc": "Protege contra un impacto válido y destruye el obstáculo, manteniendo las reglas actuales del escudo.",
+      "img": "assets/items/pw_shield.png",
+      "baseDuration": 12,
+      "color": "#ffb000",
+      "css": "#ffb000"
+    },
+    "boots": {
+      "name": "Super Pilfrut",
+      "desc": "Permite saltar mucho más alto, alcanzando techos y plataformas sin usar rampas.",
+      "img": "assets/items/pw_boots.png",
+      "baseDuration": 10,
+      "color": "#ff6f91",
+      "css": "#ff6f91"
+    },
+    "turbo": {
+      "name": "Coca-Cola Turbo",
+      "desc": "Velocidad extrema, invencibilidad y recolección automática de hojas.",
+      "img": "assets/items/pw_turbo.png",
+      "baseDuration": 5,
+      "color": "#e63946",
+      "css": "#e63946"
+    },
+    "multiplier": {
+      "name": "Yapa x2",
+      "desc": "Duplica los puntos obtenidos por distancia y monedas.",
+      "img": "assets/items/pw_multiplier.png",
+      "baseDuration": 12,
+      "color": "#ffc533",
+      "css": "#ffc533"
+    }
+  },
+  "costosMejora": [
+    250,
+    500,
+    900,
+    1500,
+    2400,
+    3600
+  ],
+  "aumentoPorNivel": 0.18,
+  "nivelMaximo": 6
+}

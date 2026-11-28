@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cap",
+    "slot": "head",
+    "name": "Gorra Camba",
+    "price": 300,
+    "img": "assets/items/acc_cap.png",
+    "desc": "La clásica gorra verde y blanca, con visera hacia atrás. Ideal para correr por Santa Cruz."
+  },
+  {
+    "id": "headphones",
+    "slot": "ears",
+    "name": "Audífonos del Trufi",
+    "price": 500,
+    "img": "assets/items/acc_headphones.png",
+    "desc": "Para escuchar música mientras esquivas micros y corres por las calles bolivianas."
+  },
+  {
+    "id": "backpack",
+    "slot": "back",
+    "name": "Mochila del Chapaco",
+    "price": 700,
+    "img": "assets/items/acc_backpack.png",
+    "desc": "Una mochila con detalles de aguayo y colores tradicionales."
+  },
+  {
+    "id": "cape",
+    "slot": "back",
+    "name": "Capa del Altiplano",
+    "price": 1200,
+    "img": "assets/items/acc_cape.png",
+    "desc": "Una capa colorida que se mueve cuando el personaje corre."
+  },
+  {
+    "id": "crown",
+    "slot": "head",
+    "name": "Corona del Salar",
+    "price": 2500,
+    "img": "assets/items/acc_crown.png",
+    "desc": "Una corona brillante inspirada en el Salar de Uyuni."
+  }
+]

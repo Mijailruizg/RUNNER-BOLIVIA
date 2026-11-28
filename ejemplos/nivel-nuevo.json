@@ -1,0 +1,147 @@
+{
+  "id": "trinidad",
+  "name": "Trinidad (Beni)",
+  "short": "Trinidad",
+  "desc": "Capital del Beni: calles de tierra roja, motos por todas partes, lagunas y atardeceres naranjas.",
+  "obstaclesText": [
+    "Troncos",
+    "Ramas bajas",
+    "Puentes y ríos",
+    "Cajas de suministros",
+    "Motocarros"
+  ],
+  "ambienceText": "Calor, atardecer y motos",
+  "sky": [
+    "#ff7b39",
+    "#ffc46b",
+    "#fff1c9"
+  ],
+  "sun": {
+    "color": "#ffe08a",
+    "x": 0.72,
+    "y": 0.6,
+    "r": 90
+  },
+  "bg": {
+    "far": "amazon",
+    "mid": "amazon",
+    "clouds": "mist"
+  },
+  "road": {
+    "style": "dirt",
+    "a": "#a0703f",
+    "b": "#956838",
+    "line": "#d8bd8a",
+    "edge": "#5fae4d",
+    "side": "#4c9a45",
+    "side2": "#43903d",
+    "curb": "#6b5236",
+    "ground": "#2c7a3c"
+  },
+  "fog": "#ffe2b8",
+  "tint": "#ffb36b",
+  "tintAlpha": 0.05,
+  "sidewalk": 2,
+  "tall": [
+    {
+      "kind": "tree",
+      "style": "giant",
+      "n": 3
+    },
+    {
+      "kind": "tree",
+      "style": "palm",
+      "n": 2
+    },
+    {
+      "kind": "building",
+      "style": "hut",
+      "n": 1
+    }
+  ],
+  "landmarks": [
+    "mirador"
+  ],
+  "span": "vines_amazon",
+  "details": [
+    "grass",
+    "flowers",
+    "puddle"
+  ],
+  "crosswalk": false,
+  "props": [
+    "fern",
+    "fern",
+    "capybara",
+    "monkey",
+    "toucan",
+    "canoe",
+    "rock"
+  ],
+  "obstacles": {
+    "low": {
+      "kind": "log"
+    },
+    "low2": {
+      "kind": "crates",
+      "label": "SUMINISTROS"
+    },
+    "high": {
+      "kind": "branch"
+    },
+    "high2": {
+      "kind": "tranquera"
+    },
+    "block": {
+      "vehicle": "logtruck",
+      "body": "#5d7c3a",
+      "stripe": "#3d2b1f",
+      "text": ""
+    },
+    "mover": {
+      "vehicle": "motocarro",
+      "body": "#e63946",
+      "stripe": "#ffd23f",
+      "text": ""
+    },
+    "ramp": "#8a5a3c"
+  },
+  "gap": {
+    "kind": "water",
+    "pit": "#2f7d8c",
+    "wall": "#6b4a2b",
+    "edge": "#7a5a38"
+  },
+  "particles": {
+    "tex": "p_leaf",
+    "tints": [
+      "#69db7c",
+      "#40c057",
+      "#c0eb75"
+    ],
+    "dir": "down"
+  },
+  "flyers": [
+    "paraba",
+    "butterfly"
+  ],
+  "mechanics": {
+    "rain": 0.3,
+    "bridge": true,
+    "flood": true
+  },
+  "song": {
+    "title": "En las playas del Beni",
+    "artist": "Los Taitas",
+    "youtube": "T5tKivbmxhI",
+    "start": 0,
+    "file": "assets/music/amazonia.mp3"
+  },
+  "music": "amazonia",
+  "ambient": "amazonia",
+  "gate": {
+    "style": "wood",
+    "text": "TRINIDAD"
+  },
+  "genre": "Taquirari beniano"
+}

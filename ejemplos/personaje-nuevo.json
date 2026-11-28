@@ -1,0 +1,35 @@
+{
+  "id": "pacena",
+  "name": "Rosa",
+  "title": "La Paceña",
+  "desc": "Personaje nuevo agregado solo con datos (JSON). Chompa verde y trenzas.",
+  "price": 500,
+  "skin": "#a8714a",
+  "blush": "#e0787a",
+  "eyes": "#2b1a10",
+  "hair": {
+    "style": "braids",
+    "color": "#2b1a10",
+    "tie": "#2ec4b6"
+  },
+  "top": {
+    "style": "aguayo",
+    "color": "#2e7d32",
+    "accent": "#ffd23f",
+    "print": ""
+  },
+  "bottom": {
+    "style": "leggings",
+    "color": "#5d2a8a"
+  },
+  "socks": "#ffd23f",
+  "shoes": {
+    "color": "#ffd23f",
+    "sole": "#1d1530",
+    "accent": "#e63946"
+  },
+  "build": {
+    "sh": 22,
+    "hip": 14
+  }
+}

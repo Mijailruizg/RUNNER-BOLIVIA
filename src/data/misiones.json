@@ -1,0 +1,18 @@
+[
+  { "type": "coins_run", "stat": "coins", "base": 80, "step": 45, "texto": "Recoge {n} hojas en una carrera" },
+  { "type": "distance_run", "stat": "distance", "base": 600, "step": 350, "texto": "Corre {n} m en una carrera" },
+  { "type": "score_run", "stat": "score", "base": 1500, "step": 1400, "texto": "Consigue {n} puntos en una carrera" },
+  { "type": "jumps_run", "stat": "jumps", "base": 12, "step": 6, "texto": "Salta {n} veces en una carrera" },
+  { "type": "slides_run", "stat": "slides", "base": 8, "step": 4, "texto": "Deslízate {n} veces en una carrera" },
+  { "type": "powerups_run", "stat": "powerups", "base": 2, "step": 1, "texto": "Usa {n} potenciadores en una carrera" },
+  { "type": "lanes_run", "stat": "lanes", "base": 30, "step": 15, "texto": "Cambia de carril {n} veces en una carrera" },
+  { "type": "smash_run", "stat": "smashed", "base": 1, "step": 1, "texto": "Destruye {n} obstáculos con turbo o escudo" },
+  { "type": "coins_total", "stat": "coins", "base": 250, "step": 200, "cumulative": true, "texto": "Acumula {n} hojas entre partidas" },
+  { "type": "runs_total", "stat": "runs", "base": 3, "step": 1, "cumulative": true, "texto": "Juega {n} partidas" },
+  { "type": "scz_meters", "stat": "scz_meters", "base": 1100, "step": 0, "fixed": true, "texto": "Recorre 1.100 m en Santa Cruz" },
+  { "type": "amazon_clean", "stat": "amazon_clean", "base": 1, "step": 0, "fixed": true, "texto": "Completa la Amazonía sin choques" },
+  { "type": "uyuni_leaves", "stat": "uyuni_leaves", "base": 100, "step": 20, "texto": "Recoge {n} hojas en el Salar de Uyuni" },
+  { "type": "reach_lapaz", "stat": "reach_lapaz", "base": 1, "step": 0, "fixed": true, "texto": "Llega a La Paz" },
+  { "type": "regions_run", "stat": "regions", "base": 3, "step": 1, "texto": "Visita {n} regiones en una partida" },
+  { "type": "power3", "stat": "powerups", "base": 3, "step": 1, "texto": "Consigue {n} potenciadores en una carrera" }
+]

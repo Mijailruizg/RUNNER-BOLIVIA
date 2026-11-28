@@ -1,0 +1,36 @@
+{
+  "moneda": "Gemas",
+  "nota": "Moneda premium del juego. Se gana jugando (no se usa dinero real).",
+  "ganar": {
+    "mision": 5,
+    "logro": 10,
+    "diario": 5,
+    "cada1000m": 1,
+    "cambio": { "hojas": 1000, "gemas": 20 }
+  },
+  "efectos": [
+    { "id": "tricolor", "name": "Estela Tricolor", "desc": "Deja un rastro rojo, amarillo y verde al correr.", "price": 59, "colores": ["#e63946", "#ffd23f", "#2ec27e"] },
+    { "id": "dorada", "name": "Estela Dorada", "desc": "Chispas de oro detrás del corredor.", "price": 79, "colores": ["#ffd23f", "#ffb000", "#fff3b0"] },
+    { "id": "coca", "name": "Estela de Hojas", "desc": "Un rastro verde de hojas de coca.", "price": 49, "colores": ["#8ff05a", "#36d47c"] },
+    { "id": "wiphala", "name": "Estela Arcoíris", "desc": "Todos los colores de los Andes, uno tras otro.", "price": 99, "colores": ["#e63946", "#ff7a1a", "#ffd23f", "#ffffff", "#2ec27e", "#2a7fff", "#8b5cf6"] }
+  ],
+  "potenciadores": [
+    { "id": "revive", "name": "Segunda Oportunidad", "desc": "Si chocas o caes, sigues corriendo una vez más. Se usa sola.", "price": 39, "poder": null },
+    { "id": "magnet", "name": "Imán Inicial", "desc": "Empiezas la carrera con la Chuspa Magnética activa.", "price": 15, "poder": "magnet" },
+    { "id": "shield", "name": "Escudo Inicial", "desc": "Empiezas la carrera con el Casco Minero.", "price": 19, "poder": "shield" },
+    { "id": "multiplier", "name": "Yapa Inicial", "desc": "Empiezas la carrera con el multiplicador x2.", "price": 25, "poder": "multiplier" }
+  ],
+  "vip": {
+    "name": "Pase VIP",
+    "price": 199,
+    "bonoHojas": 0.2,
+    "bonoDiarioGemas": 10,
+    "ventajas": [
+      "Insignia VIP en el menú y durante la carrera",
+      "Aura dorada alrededor de tu corredor",
+      "+20 % de hojas al terminar cada carrera",
+      "+10 gemas extra en el regalo diario",
+      "Zona exclusiva: practica en cualquier región, aunque no la hayas desbloqueado"
+    ]
+  }
+}

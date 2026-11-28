@@ -1,0 +1,11 @@
+{
+  "id": "d500",
+  "name": "Calentando motores",
+  "desc": "Corre 500 m en una carrera",
+  "reward": 80,
+  "regla": {
+    "de": "carrera",
+    "campo": "distance",
+    "min": 500
+  }
+}

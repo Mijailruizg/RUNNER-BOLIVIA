@@ -1,0 +1,473 @@
+{
+  "corredores": [
+    {
+      "id": "evo",
+      "name": "Evo Morales",
+      "title": "El Corredor del Trópico",
+      "desc": "Caricatura de parodia. Pelo negro abundante con raya y flequillo, saco azul oscuro con bordado de colores en el cuello.",
+      "price": 0,
+      "parody": true,
+      "skin": "#a46a45",
+      "blush": "#b8644a",
+      "eyes": "#1a0f0a",
+      "hair": {
+        "style": "evo",
+        "color": "#141418",
+        "tie": "#141418"
+      },
+      "top": {
+        "style": "suit",
+        "color": "#1c2340",
+        "accent": "#ffffff",
+        "print": "",
+        "trim": true
+      },
+      "bottom": {
+        "style": "pants",
+        "color": "#1c2340"
+      },
+      "socks": "#1d1d24",
+      "shoes": {
+        "color": "#1d1d24",
+        "sole": "#3d3d44",
+        "accent": "#1d1d24"
+      },
+      "build": {
+        "sh": 26,
+        "hip": 16
+      },
+      "face": {
+        "brows": "thick",
+        "wide": 1.1,
+        "eyes": "narrow",
+        "nose": "wide",
+        "expr": "neutral"
+      }
+    },
+    {
+      "id": "jhonny",
+      "name": "Jhonny Fernández",
+      "title": "El Alcalde Veloz",
+      "desc": "Caricatura de parodia. Pelo peinado hacia atrás con volumen, gran sonrisa y saco azul con camisa blanca abierta.",
+      "price": 0,
+      "parody": true,
+      "skin": "#d9a07a",
+      "blush": "#e8806a",
+      "eyes": "#2a1a10",
+      "hair": {
+        "style": "pompadour",
+        "color": "#16120f",
+        "tie": "#16120f"
+      },
+      "top": {
+        "style": "suit",
+        "color": "#2a52be",
+        "accent": "#ffffff",
+        "print": ""
+      },
+      "bottom": {
+        "style": "pants",
+        "color": "#1f3a8a"
+      },
+      "socks": "#1d1d24",
+      "shoes": {
+        "color": "#3d2a1a",
+        "sole": "#1d1d24",
+        "accent": "#3d2a1a"
+      },
+      "build": {
+        "sh": 26,
+        "hip": 16
+      },
+      "face": {
+        "brows": "thick",
+        "wide": 1.06,
+        "expr": "grin",
+        "lines": true
+      }
+    },
+    {
+      "id": "martina",
+      "name": "Martina",
+      "title": "La Exploradora",
+      "desc": "Personaje original. Aventurera con mochila pequeña y ropa deportiva.",
+      "price": 1500,
+      "skin": "#d9a07a",
+      "blush": "#f08f8a",
+      "eyes": "#4a2c18",
+      "hair": {
+        "style": "ponytail",
+        "color": "#5a3418",
+        "tie": "#ffd23f"
+      },
+      "top": {
+        "style": "hoodie",
+        "color": "#2ec4b6",
+        "accent": "#ffffff",
+        "print": "M"
+      },
+      "bottom": {
+        "style": "leggings",
+        "color": "#2b2f6b"
+      },
+      "socks": "#ffffff",
+      "shoes": {
+        "color": "#ff7a1a",
+        "sole": "#ffffff",
+        "accent": "#1d1530"
+      },
+      "build": {
+        "sh": 22,
+        "hip": 14
+      },
+      "pack": true
+    },
+    {
+      "id": "inti",
+      "name": "Inti",
+      "title": "El Viajero",
+      "desc": "Personaje original. Montañista con chullo andino y chamarra de montaña.",
+      "price": 3500,
+      "skin": "#b97a52",
+      "blush": "#d9785e",
+      "eyes": "#3a2010",
+      "hair": {
+        "style": "chullo",
+        "color": "#1d1510",
+        "tie": "#e63946"
+      },
+      "top": {
+        "style": "jacket",
+        "color": "#ff7a1a",
+        "accent": "#1d1530",
+        "print": "bolt"
+      },
+      "bottom": {
+        "style": "pants",
+        "color": "#3d5a2e"
+      },
+      "socks": "#e63946",
+      "shoes": {
+        "color": "#5d4037",
+        "sole": "#ffd23f",
+        "accent": "#ffd23f"
+      },
+      "build": {
+        "sh": 24,
+        "hip": 15
+      }
+    },
+    {
+      "id": "killa",
+      "name": "Killa",
+      "title": "La Aventurera",
+      "desc": "Personaje original. Trenzas largas, ropa colorida con aguayo y zapatillas modernas.",
+      "price": 7000,
+      "skin": "#a8714a",
+      "blush": "#e0787a",
+      "eyes": "#2b1a10",
+      "hair": {
+        "style": "braids",
+        "color": "#141414",
+        "tie": "#ff3d7f"
+      },
+      "top": {
+        "style": "aguayo",
+        "color": "#c2185b",
+        "accent": "#ffd23f",
+        "print": ""
+      },
+      "bottom": {
+        "style": "leggings",
+        "color": "#1d1530"
+      },
+      "socks": "#ffd23f",
+      "shoes": {
+        "color": "#ffffff",
+        "sole": "#ff3d7f",
+        "accent": "#2ec4b6"
+      },
+      "build": {
+        "sh": 22,
+        "hip": 14
+      }
+    },
+    {
+      "id": "pacena",
+      "name": "Rosa",
+      "title": "La Paceña",
+      "desc": "Personaje nuevo agregado solo con datos (JSON). Chompa verde y trenzas.",
+      "price": 500,
+      "skin": "#a8714a",
+      "blush": "#e0787a",
+      "eyes": "#2b1a10",
+      "hair": {
+        "style": "braids",
+        "color": "#2b1a10",
+        "tie": "#2ec4b6"
+      },
+      "top": {
+        "style": "aguayo",
+        "color": "#2e7d32",
+        "accent": "#ffd23f",
+        "print": ""
+      },
+      "bottom": {
+        "style": "leggings",
+        "color": "#5d2a8a"
+      },
+      "socks": "#ffd23f",
+      "shoes": {
+        "color": "#ffd23f",
+        "sole": "#1d1530",
+        "accent": "#e63946"
+      },
+      "build": {
+        "sh": 22,
+        "hip": 14
+      }
+    },
+    {
+      "id": "tupac",
+      "name": "Tupac Katari",
+      "title": "El Corredor Rebelde",
+      "desc": "Caricatura de parodia. Pelo largo y oscuro, con una banda en la cabeza, chaleco tradicional y pantalones oscuros.",
+      "price": 0,
+      "parody": true,
+      "skin": "#a46a45",
+      "blush": "#b8644a",
+      "eyes": "#1a0f0a",
+      "hair": {
+        "style": "long",
+        "color": "#141418",
+        "tie": "#141418"
+      },
+      "top": {
+        "style": "vest",
+        "color": "#1c2340",
+        "accent": "#ffffff",
+        "print": "",
+        "trim": true
+      },
+      "bottom": {
+        "style": "pants",
+        "color": "#1c2340"
+      },
+      "socks": "#1d1d24",
+      "shoes": {
+        "color": "#1d1d24",
+        "sole": "#3d3d44",
+        "accent": "#1d1d24"
+      },
+      "build": {
+        "sh": 26,
+        "hip": 16
+      },
+      "face": {
+        "brows": "thick",
+        "wide": 1.1,
+        "eyes": "narrow",
+        "nose": "wide",
+        "expr": "neutral"
+      }
+    },
+    {
+      "blush": "#d9786e",
+      "eyes": "#2b1a10",
+      "socks": "#1d1d24",
+      "shoes": {
+        "color": "#c9a43a",
+        "sole": "#3b2a20",
+        "accent": "#7a2f1d"
+      },
+      "build": {
+        "sh": 24,
+        "hip": 15
+      },
+      "id": "chasqui",
+      "name": "Chasqui",
+      "title": "El Mensajero Inca",
+      "desc": "Personaje premium original. El corredor más rápido de los Andes, con chullo y aguayo.",
+      "price": 49,
+      "moneda": "gemas",
+      "skin": "#a8714a",
+      "hair": {
+        "style": "chullo",
+        "color": "#1d1510",
+        "tie": "#e63946"
+      },
+      "top": {
+        "style": "aguayo",
+        "color": "#7a2f1d",
+        "accent": "#ffd23f",
+        "print": ""
+      },
+      "bottom": {
+        "style": "shorts",
+        "color": "#3b2a20"
+      }
+    },
+    {
+      "blush": "#d9786e",
+      "eyes": "#2b1a10",
+      "socks": "#1d1d24",
+      "shoes": {
+        "color": "#ffd23f",
+        "sole": "#1d1530",
+        "accent": "#8e24aa"
+      },
+      "build": {
+        "sh": 22,
+        "hip": 15
+      },
+      "id": "cholita",
+      "name": "Cholita Luchadora",
+      "title": "La Reina del Ring",
+      "desc": "Personaje premium original. Trenzas largas, manta de colores y mucha fuerza.",
+      "price": 99,
+      "moneda": "gemas",
+      "skin": "#9c6644",
+      "hair": {
+        "style": "braids",
+        "color": "#141414",
+        "tie": "#ff3fa0"
+      },
+      "top": {
+        "style": "aguayo",
+        "color": "#8e24aa",
+        "accent": "#ffd23f",
+        "print": ""
+      },
+      "bottom": {
+        "style": "leggings",
+        "color": "#e91e63"
+      }
+    },
+    {
+      "blush": "#d9786e",
+      "eyes": "#2b1a10",
+      "socks": "#1d1d24",
+      "shoes": {
+        "color": "#ffd23f",
+        "sole": "#7a5a10",
+        "accent": "#ffffff"
+      },
+      "build": {
+        "sh": 27,
+        "hip": 15
+      },
+      "id": "caporal",
+      "name": "Caporal Dorado",
+      "title": "El Bailarín del Carnaval",
+      "desc": "Personaje premium original. Traje de caporal con bordados de colores y botas brillantes.",
+      "price": 149,
+      "moneda": "gemas",
+      "skin": "#b07a52",
+      "hair": {
+        "style": "slick",
+        "color": "#1d1510",
+        "tie": "#1d1510"
+      },
+      "top": {
+        "style": "suit",
+        "color": "#b8862b",
+        "accent": "#ffffff",
+        "print": "",
+        "trim": true
+      },
+      "bottom": {
+        "style": "pants",
+        "color": "#f7f7f2"
+      },
+      "face": {
+        "brows": "thick",
+        "expr": "grin"
+      }
+    }
+  ],
+  "perseguidores": [
+    {
+      "id": "rodrigo",
+      "name": "Rodrigo Paz",
+      "title": "Perseguidor",
+      "desc": "Caricatura de parodia: pelo corto oscuro con raya al costado y canas en las sienes, chaleco acolchado naranja sobre camisa celeste.",
+      "parody": true,
+      "socks": "#1d1d24",
+      "skin": "#e2b08c",
+      "blush": "#e88a7a",
+      "eyes": "#3a2414",
+      "hair": {
+        "style": "side",
+        "color": "#2a2220",
+        "gray": "#9b958e",
+        "tie": "#2a2220"
+      },
+      "top": {
+        "style": "vest",
+        "color": "#ff5a1f",
+        "sleeve": "#bcd3ea",
+        "accent": "#dcdcdc",
+        "print": ""
+      },
+      "bottom": {
+        "style": "pants",
+        "color": "#2b3445"
+      },
+      "shoes": {
+        "color": "#3b2a20",
+        "sole": "#1d1d24",
+        "accent": "#3b2a20"
+      },
+      "build": {
+        "sh": 26,
+        "hip": 15
+      },
+      "face": {
+        "brows": "thick",
+        "wide": 1.04,
+        "expr": "smile"
+      }
+    },
+    {
+      "id": "mamen",
+      "name": "Mamén Saavedra",
+      "title": "Perseguidor",
+      "desc": "Caricatura de parodia: pelo oscuro ondulado peinado hacia atrás que llega al cuello, cara alargada y camisa celeste.",
+      "parody": true,
+      "socks": "#1d1d24",
+      "skin": "#dcab88",
+      "blush": "#e0907e",
+      "eyes": "#3d2a1a",
+      "hair": {
+        "style": "wavy",
+        "color": "#2a1d17",
+        "gray": "#6e6560",
+        "tie": "#2a1d17"
+      },
+      "top": {
+        "style": "shirt",
+        "color": "#bcd6ec",
+        "accent": "#ffffff",
+        "print": ""
+      },
+      "bottom": {
+        "style": "pants",
+        "color": "#34496b"
+      },
+      "shoes": {
+        "color": "#1d1d24",
+        "sole": "#3d3d44",
+        "accent": "#1d1d24"
+      },
+      "build": {
+        "sh": 24,
+        "hip": 14
+      },
+      "face": {
+        "brows": "thick",
+        "wide": 0.95,
+        "long": 3
+      }
+    }
+  ]
+}

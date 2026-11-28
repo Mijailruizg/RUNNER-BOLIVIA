@@ -1,0 +1,7 @@
+{
+  "type": "coins_cochabamba",
+  "stat": "coins",
+  "base": 120,
+  "step": 40,
+  "texto": "Recoge {n} hojas de coca en una carrera (misión nueva)"
+}
